@@ -140,12 +140,12 @@ namespace CurrencyConverter_Static
 
         private void btnCancel_Click(object sender, RoutedEventArgs e)
         {
-            
+            // To Do
         }
 
         private void btnSave_Click(object sender, RoutedEventArgs e)
         {
-
+            // To Do
         }
     }
 }
